@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python : app.main",
+            "cwd": "${workspaceFolder}",
+            "type": "python",
+            "request": "launch",
+            "program": "venv/Scripts/uvicorn.exe",
+            "args": ["main:app", "--host=127.0.0.1", "--port=8000", "--reload", "--log-level=error" ],
+            //"args": ["main:app", "--host=127.0.0.1", "--port=8000" ],
+            "console": "integratedTerminal",
+        }
+    ]
+}
